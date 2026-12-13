@@ -16,4 +16,4 @@ button { font:inherit; cursor:pointer; padding:7px 15px; border:1px solid; borde
 button:hover { box-shadow:0 0 0 2px #a6b5ac }
 output { display:block; font-size:15px }
 @media(max-width:700px){ .art { width:76px; margin:0 0 8px 10px } main { margin:0 auto } form { gap:8px } }
-.subscribe { margin-top:12px; padding:12px 22px; font-weight:600; color:white; background:#703390 }
+.subscribe { margin-top:12px; padding:12px 22px; font-weight:600; color:white; background:#006556 }
