@@ -1,0 +1,18 @@
+* { box-sizing:border-box }
+body { margin:0; background:#f6f5ef; color:#172d2d; font:17px/1.55 "Segoe UI",sans-serif }
+main { max-width:930px; margin:5vh auto; padding:0 6vw }
+header,footer,form { display:flex; align-items:center; flex-wrap:wrap; gap:14px }
+header,footer { font-size:15px; padding:20px 0 }
+header { border-bottom:1px solid #a6b5ac }
+strong { padding:10px; background:#172d2d; color:#eaff83; border-radius:50% }
+section { padding:clamp(30px,6vw,64px) 0 }
+small { font-weight:700; letter-spacing:.14em; font-size:12px }
+h1 { font-size:clamp(36px,5vw,58px); line-height:1.08; letter-spacing:-.05em; margin:16px 0 24px }
+p { max-width:31em }
+.art { width:28%; float:right; margin:1em 0 20px 28px; background:#b9d9ca; border-radius:48% 48% 12px 12px }
+svg { display:block; margin:24% auto 14%; width:85% }
+footer { border-top:1px solid #a6b5ac; justify-content:space-between }
+button { font:inherit; cursor:pointer; padding:7px 15px; border:1px solid; border-radius:30px; background:transparent; color:inherit }
+button:hover { box-shadow:0 0 0 2px #a6b5ac }
+output { display:block; font-size:15px }
+@media(max-width:700px){ .art { width:76px; margin:0 0 8px 10px } main { margin:0 auto } form { gap:8px } }
