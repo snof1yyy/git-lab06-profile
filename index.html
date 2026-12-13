@@ -25,7 +25,11 @@
   </section>
   <footer>
     <span>Проект 06 / Ветки Git</span>
-    <!-- Вход -->
+    <form onsubmit="return false" onclick="if(event.target.tagName==='BUTTON')document.querySelector('output').textContent='Учебный вход через '+event.target.textContent+'. Авторизация отключена.'">
+      <span>Войти через</span>
+      <button type="button">VK</button>
+      <button type="button">GitHub</button>
+    </form>
   </footer>
   <output aria-live="polite"></output>
 </main>
